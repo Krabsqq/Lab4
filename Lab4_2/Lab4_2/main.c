@@ -59,3 +59,33 @@ void print_row_col_sums(int** A, int rows_a, int cols_a, int** B, int rows_b, in
         printf("Column %d: %d\n", j, sum);
     }
 }
+// Трансформації матриць
+int** transpose_matrix(int** B, int rows, int cols) {
+    int** transposed = create_matrix(cols, rows);
+
+    for (int i = 0; i < cols; i++) {
+        for (int j = 0; j < rows; j++) {
+            transposed[i][j] = B[j][i];
+        }
+    }
+    return transposed;
+}
+
+int** multiply_matrices(int** A, int rows_a, int cols_a, int** B, int rows_b, int cols_b) {
+    if (cols_a != rows_b) {
+        printf("Error: Cannot multiply matrices - incompatible dimensions!\n");
+        return NULL;
+    }
+
+    int** result = create_matrix(rows_a, cols_b);
+
+    for (int i = 0; i < rows_a; i++) {
+        for (int j = 0; j < cols_b; j++) {
+            result[i][j] = 0;
+            for (int k = 0; k < cols_a; k++) {
+                result[i][j] += A[i][k] * B[k][j];
+            }
+        }
+    }
+    return result;
+}
