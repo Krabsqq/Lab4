@@ -29,3 +29,31 @@ float find_max(const float* B, unsigned int Size) {
     }
     return max;
 }
+// Функції роботи з масивами
+void fill_int_array(unsigned int* A, unsigned int Size) {
+    for (unsigned int j = 0; j < Size; j++) {
+        A[j] = Size - (j + 1);
+    }
+}
+
+void fill_float_array(float* B, unsigned int Size) {
+    for (unsigned int j = 0; j < Size; j++) {
+        B[j] = 5.0f * j + 5.0f;
+    }
+}
+
+void print_int_array(const unsigned int* A, unsigned int Size) {
+    printf("[");
+    for (unsigned int i = 0; i < Size; i++) {
+        printf("%u%s", A[i], (i < Size - 1) ? ", " : "");
+    }
+    printf("]\n");
+}
+
+void print_float_array(const float* B, unsigned int Size) {
+    printf("[");
+    for (unsigned int i = 0; i < Size; i++) {
+        printf("%.1f%s", B[i], (i < Size - 1) ? ", " : "");
+    }
+    printf("]\n");
+}
