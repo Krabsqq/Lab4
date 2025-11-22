@@ -57,3 +57,50 @@ void print_float_array(const float* B, unsigned int Size) {
     }
     printf("]\n");
 }
+// Основна програма
+int main() {
+    unsigned int Size;
+
+    printf("Laboratory Work: Dynamic Arrays\n");
+    printf("Enter array size: ");
+    if (scanf_s("%u", &Size) != 1) {
+        printf("Error: invalid input!\n");
+        return 1;
+    }
+
+    if (Size == 0) {
+        printf("Error: array size cannot be 0!\n");
+        return 1;
+    }
+
+    unsigned int* A = (unsigned int*)malloc(Size * sizeof(unsigned int));
+    float* B = (float*)malloc(Size * sizeof(float));
+
+    if (A == NULL || B == NULL) {
+        printf("Memory allocation error!\n");
+        if (A) free(A);
+        if (B) free(B);
+        return 1;
+    }
+
+    fill_int_array(A, Size);
+    fill_float_array(B, Size);
+
+    printf("Array A: ");
+    print_int_array(A, Size);
+    printf("Array B: ");
+    print_float_array(B, Size);
+
+    double average_value = mean_value(A, Size);
+    unsigned int min_value = find_min(A, Size);
+    float max_value = find_max(B, Size);
+
+    printf("Mean value: %.2f\n", average_value);
+    printf("Minimum value: %u\n", min_value);
+    printf("Maximum value: %.2f\n", max_value);
+
+    free(A);
+    free(B);
+
+    return 0;
+}
