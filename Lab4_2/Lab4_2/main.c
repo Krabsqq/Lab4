@@ -89,3 +89,15 @@ int** multiply_matrices(int** A, int rows_a, int cols_a, int** B, int rows_b, in
     }
     return result;
 }
+// Сортування
+void sort_matrix_row(int** A, int row, int cols) {
+    for (int i = 0; i < cols - 1; i++) {
+        for (int j = 0; j < cols - i - 1; j++) {
+            if (A[row][j] > A[row][j + 1]) {
+                int temp = A[row][j];
+                A[row][j] = A[row][j + 1];
+                A[row][j + 1] = temp;
+            }
+        }
+    }
+}
