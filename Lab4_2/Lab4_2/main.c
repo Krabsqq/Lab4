@@ -27,3 +27,35 @@ void print_matrix(int** matrix, int rows, int cols) {
         printf("\n");
     }
 }
+// Аналітичні функції
+void max_min_above_diagonal(int** A, int n, int* max_val, int* min_val) {
+    *max_val = A[0][1];
+    *min_val = A[0][1];
+
+    for (int i = 0; i < n; i++) {
+        for (int j = i + 1; j < n; j++) {
+            if (A[i][j] > *max_val) *max_val = A[i][j];
+            if (A[i][j] < *min_val) *min_val = A[i][j];
+        }
+    }
+}
+
+void print_row_col_sums(int** A, int rows_a, int cols_a, int** B, int rows_b, int cols_b) {
+    printf("Row sums of matrix A:\n");
+    for (int i = 0; i < rows_a; i++) {
+        int sum = 0;
+        for (int j = 0; j < cols_a; j++) {
+            sum += A[i][j];
+        }
+        printf("Row %d: %d\n", i, sum);
+    }
+
+    printf("\nColumn sums of matrix B:\n");
+    for (int j = 0; j < cols_b; j++) {
+        int sum = 0;
+        for (int i = 0; i < rows_b; i++) {
+            sum += B[i][j];
+        }
+        printf("Column %d: %d\n", j, sum);
+    }
+}

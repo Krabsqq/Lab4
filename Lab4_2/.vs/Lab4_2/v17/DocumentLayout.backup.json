@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Krabs\\Desktop\\Lab4_2\\",
+  "WorkspaceRootPath": "C:\\Users\\Krabs\\source\\L4\\Lab4_2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1C8FB0CA-E016-42C0-834C-A1E97FE50A3B}|Lab4_2\\Lab4_2.vcxproj|C:\\Users\\Krabs\\Desktop\\Lab4_2\\Lab4_2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{1C8FB0CA-E016-42C0-834C-A1E97FE50A3B}|Lab4_2\\Lab4_2.vcxproj|C:\\Users\\Krabs\\source\\L4\\Lab4_2\\Lab4_2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1C8FB0CA-E016-42C0-834C-A1E97FE50A3B}|Lab4_2\\Lab4_2.vcxproj|solutionrelative:Lab4_2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "main.c",
-              "DocumentMoniker": "C:\\Users\\Krabs\\Desktop\\Lab4_2\\Lab4_2\\main.c",
+              "DocumentMoniker": "C:\\Users\\Krabs\\source\\L4\\Lab4_2\\Lab4_2\\main.c",
               "RelativeDocumentMoniker": "Lab4_2\\main.c",
-              "ToolTip": "C:\\Users\\Krabs\\Desktop\\Lab4_2\\Lab4_2\\main.c",
+              "ToolTip": "C:\\Users\\Krabs\\source\\L4\\Lab4_2\\Lab4_2\\main.c",
               "RelativeToolTip": "Lab4_2\\main.c",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAowBwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowDwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-11-22T14:19:21.89Z",
               "EditorCaption": ""
