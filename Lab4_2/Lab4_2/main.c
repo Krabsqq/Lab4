@@ -101,3 +101,88 @@ void sort_matrix_row(int** A, int row, int cols) {
         }
     }
 }
+// Головна програма
+int main() {
+    srand(time(NULL));
+    int n, choice;
+
+    printf("Enter matrix size: ");
+    scanf("%d", &n);
+
+    // Створення матриць
+    int** A = create_matrix(n, n);
+    int** B = create_matrix(n, n);
+
+    // Заповнення матриць випадковими значеннями
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            A[i][j] = rand() % 10;
+            B[i][j] = rand() % 10;
+        }
+    }
+
+    printf("\n=== Matrix Operations ===\n");
+    printf("1. Find max/min above main diagonal\n");
+    printf("2. Transpose matrix B\n");
+    printf("3. Matrix multiplication A*B\n");
+    printf("4. Sort first row of matrix A\n");
+    printf("5. Print row/column sums\n");
+    printf("Enter your choice (1-5): ");
+    scanf("%d", &choice);
+
+    printf("\nMatrix A:\n");
+    print_matrix(A, n, n);
+    printf("\nMatrix B:\n");
+    print_matrix(B, n, n);
+
+    switch (choice) {
+    case 1: {
+        int max_val, min_val;
+        max_min_above_diagonal(A, n, &max_val, &min_val);
+        printf("\nMax above diagonal: %d\n", max_val);
+        printf("Min above diagonal: %d\n", min_val);
+        break;
+    }
+
+    case 2: {
+        int** transposed = transpose_matrix(B, n, n);
+        printf("\nTransposed matrix B:\n");
+        print_matrix(transposed, n, n);
+        free_matrix(transposed, n);
+        break;
+    }
+
+    case 3: {
+        int** product = multiply_matrices(A, n, n, B, n, n);
+        if (product != NULL) {
+            printf("\nMatrix multiplication A*B:\n");
+            print_matrix(product, n, n);
+            free_matrix(product, n);
+        }
+        break;
+    }
+
+    case 4: {
+        printf("\nMatrix A before sorting first row:\n");
+        print_matrix(A, n, n);
+        sort_matrix_row(A, 0, n);
+        printf("\nMatrix A after sorting first row:\n");
+        print_matrix(A, n, n);
+        break;
+    }
+
+    case 5: {
+        print_row_col_sums(A, n, n, B, n, n);
+        break;
+    }
+
+    default:
+        printf("Invalid choice!\n");
+    }
+
+    free_matrix(A, n);
+    free_matrix(B, n);
+
+    printf("\nProgram completed.\n");
+    return 0;
+}

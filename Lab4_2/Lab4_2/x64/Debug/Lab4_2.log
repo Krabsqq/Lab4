@@ -1,3 +1,3 @@
 ﻿  main.c
-C:\Users\Krabs\source\lab3_2\Lab4_2\Lab4_2\main.c(113,11): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
-  Lab4_2.vcxproj -> C:\Users\Krabs\source\lab3_2\Lab4_2\x64\Debug\Lab4_2.exe
+C:\Users\Krabs\source\L4\Lab4_2\Lab4_2\main.c(106,11): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Lab4_2.vcxproj -> C:\Users\Krabs\source\L4\Lab4_2\x64\Debug\Lab4_2.exe
