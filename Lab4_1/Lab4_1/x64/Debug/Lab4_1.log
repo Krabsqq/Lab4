@@ -1,0 +1,7 @@
+﻿  main.c
+D:\Новая папка (3)\VC\Tools\MSVC\14.44.35207\include\vcruntime.h(91,13): warning C4005: '_CRT_END_C_HEADER': macro redefinition
+  (compiling source file 'main.c')
+      C:\Users\Krabs\source\lab3_2\Lab4_1\Lab4_1\main.c(1,9):
+      see previous definition of '_CRT_END_C_HEADER'
+  
+  Lab4_1.vcxproj -> C:\Users\Krabs\source\lab3_2\Lab4_1\x64\Debug\Lab4_1.exe
